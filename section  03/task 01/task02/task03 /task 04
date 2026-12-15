@@ -1,0 +1,86 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+    float price, tax, total;
+    int quantity;
+    cout << "enter price:" ;
+    cin >> price;
+    
+    cout << "enter quantity:";
+    cin >> quantity ;
+    
+    float subtotal = price * quantity;
+    tax = subtotal * 0.14;
+    total = subtotal + tax;
+    
+    cout << "subtotal" << subtotal << endl;
+    cout << "tax:"  << total << endl;
+    cout << "total bill" << total << endl;
+    
+return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+int main()
+{
+    int s, h, m, sec;
+    cout << "enter seconds:";
+    cin >> s;
+    h = s / 3600;
+    m = (s % 3600) / 60;
+    sec + s % 60;
+    cout << "hours:" << h << endl;
+    cout << " minutes:" << m << endl;
+    cout << "seconds:" << sec << endl;
+    
+    return 0;
+
+}
+
+
+
+#include <iostream>
+using namespace std;
+int main()
+{
+    int s, h, m, sec;
+    cout << "enter seconds:";
+    cin >> s;
+    h = s / 3600;
+    m = (s % 3600) / 60;
+    sec + s % 60;
+    cout << "hours:" << h << endl;
+    cout << " minutes:" << m << endl;
+    cout << "seconds:" << sec << endl;
+    
+    return 0;
+
+
+
+#include <iostream>
+using namespace std;
+int main()
+{
+ int quiz1 =6, quiz2 = 9, quiz3 = 12;
+double fahrengeit = 100.0;
+int obtained = 40, total = 80;
+int bonus = 15;
+
+double average = quiz1 + quiz2 + quiz3/3;
+double celsius = 5/9*(fahrengeit - 32);
+double percentage = obtained / total * 100;
+bonus=5;
+int leftover = 18 % 5;
+
+cout << "average:" << average << endl;
+cout << "celsius:" << celsius << endl;
+cout << "percentage:" << percentage << endl;
+cout << "bonus:" << bonus << endl;
+cout << "leftover:" << leftover << endl;
+return 0;
+}
+  
+}
